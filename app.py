@@ -1,3 +1,6 @@
+import os
+os.environ["GRADIO_ANALYTICS_ENABLED"] = "False"
+
 import pickle
 import numpy as np
 import pandas as pd
@@ -100,6 +103,6 @@ demo = gr.Interface(
 )
 
 if __name__ == "__main__":
-    import os
     port = int(os.environ.get("PORT", 7860))
-    demo.launch(server_name="0.0.0.0", server_port=port)
+    print(f"Starting Gradio on 0.0.0.0:{port}")
+    demo.launch(server_name="0.0.0.0", server_port=port, show_error=True)
