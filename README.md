@@ -193,6 +193,13 @@ B.Tech – Computer Science Engineering (Data Science)
 
 St. Vincent Pallotti College of Engineering and Technology, Nagpur.
 
+## 🎥 Project Demonstration
+
+Watch the complete demonstration of our Driver Behaviour Classification using Sensor Fusion project.
+
+[▶ Watch Project Demo on Google Drive](https://drive.google.com/file/d/18nYiarAlgGbkjncSwNWs_QCcvChqUFw0/view?usp=sharing)
+
+
 [GitHub Profile](https://github.com/nandinikarambe)
 
 ---
