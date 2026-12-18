@@ -4,6 +4,22 @@
   <b>Deep Learning | Sensor Fusion | LSTM | Python | Gradio</b>
 </p>
 
+<p align="center">
+  <a href="https://driver-behaviour-classification-using-nmt7.onrender.com">
+    <b>🚀 OPEN LIVE APPLICATION</b>
+  </a>
+</p>
+
+## 🌐 Live Application
+
+Try the deployed Driver Behaviour Classification application:
+
+**[Click Here to Open Live Application](https://driver-behaviour-classification-using-nmt7.onrender.com)**
+
+The application is hosted on Render. Free hosting services may take some time to wake up after periods of inactivity.
+
+---
+
 ## 📌 Project Overview
 
 Driver Behaviour Classification Using Sensor Fusion is a machine learning and deep learning project that analyzes vehicle sensor data to classify driving behaviour into three categories:
@@ -30,7 +46,7 @@ A sequence-based Long Short-Term Memory (LSTM) network is developed to learn tem
 The project uses a labelled Comma2k19-derived dataset.
 
 | Dataset detail | Value |
-|---|---|
+|---|---:|
 | Total records | 2,986 |
 | Total columns | 27 |
 | Driving segments | 22 |
@@ -118,13 +134,13 @@ The project includes:
 
 ## 🖥️ Interactive Dashboard
 
-An interactive Gradio dashboard was developed to explore driver behaviour predictions and sensor-related information.
+An interactive Gradio dashboard was developed to explore driver behaviour predictions using the trained LSTM model and preprocessing pipeline.
 
-The dashboard uses the trained model and preprocessing pipeline to produce behaviour classifications.
+### 🚀 Try the Application
 
-**Demo video:** Add your demonstration video link here.
+**[OPEN LIVE DRIVER BEHAVIOUR CLASSIFICATION APP](https://driver-behaviour-classification-using-nmt7.onrender.com)**
 
-**Live application:** Deployment link will be added after hosting.
+The application provides an interface for selecting driving segments and generating behaviour predictions.
 
 ## 📁 Repository Structure
 
@@ -140,17 +156,12 @@ Driver-Behaviour-Classification-using-Sensor-Fusion/
 ├── final_scaler.pkl
 ├── final_config.pkl
 │
-├── notebooks/
-│   └── Final_year_project.ipynb
+├── Driver_Behaviour_Classification.ipynb.ipynb
 │
-├── screenshots/
-│
-└── demo/
+└── screenshots/
 ```
 
-*The folder structure above is the planned organized structure; some folders will be added during repository cleanup.*
-
-## 🚀 How to Run the Project
+## 🚀 How to Run the Project Locally
 
 ### 1. Clone the repository
 
@@ -170,20 +181,28 @@ cd Driver-Behaviour-Classification-using-Sensor-Fusion
 pip install -r requirements.txt
 ```
 
-### 4. Run the notebook
+### 4. Run the application
 
-Open the notebook using Google Colab or Jupyter Notebook and execute the cells in order.
+```bash
+python app.py
+```
 
-*The standalone application setup will be documented after the deployment code is finalized.*
+### 5. Open the local application
+
+Open the Gradio URL displayed in your terminal, usually:
+
+```text
+http://127.0.0.1:7860
+```
 
 ## 🔮 Future Improvements
 
 - Improve generalization across different driving sessions.
 - Evaluate the model on more diverse driving data.
 - Improve recognition of underrepresented behaviour classes.
-- Develop a standalone web application.
 - Explore real-time vehicle sensor integration.
-- Deploy the application for accessible demonstrations.
+- Improve prediction reliability.
+- Extend deployment capabilities.
 
 ## 👩‍💻 Developed By
 
@@ -193,15 +212,16 @@ B.Tech – Computer Science Engineering (Data Science)
 
 St. Vincent Pallotti College of Engineering and Technology, Nagpur.
 
+**GitHub:** [Nandini Karambe](https://github.com/nandinikarambe)
+
 ## 🎥 Project Demonstration
 
 Watch the complete demonstration of our Driver Behaviour Classification using Sensor Fusion project.
 
 [▶ Watch Project Demo on Google Drive](https://drive.google.com/file/d/18nYiarAlgGbkjncSwNWs_QCcvChqUFw0/view?usp=sharing)
 
-
-[GitHub Profile](https://github.com/nandinikarambe)
-
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
+
+**Live Demo:** https://driver-behaviour-classification-using-nmt7.onrender.com
